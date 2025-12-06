@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SalmanSukaCoklatt - Halaman Donasi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 500px;
+            width: 100%;
+            background-color: white;
+            border-radius: 16px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            padding: 30px;
+            margin-top: 30px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        
+        .name {
+            color: #2d3436;
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+        }
+        
+        .thank-you {
+            color: #636e72;
+            font-size: 16px;
+            margin-bottom: 25px;
+            text-align: center;
+            padding: 15px;
+            background-color: #f8f9fa;
+            border-radius: 10px;
+        }
+        
+        .support-btn {
+            display: block;
+            width: 100%;
+            background-color: #0984e3;
+            color: white;
+            border: none;
+            border-radius: 12px;
+            padding: 18px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin: 25px 0;
+            text-align: center;
+            text-decoration: none;
+        }
+        
+        .support-btn:hover {
+            background-color: #0770c4;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(9, 132, 227, 0.2);
+        }
+        
+        .support-btn:active {
+            transform: translateY(0);
+        }
+        
+        .divider {
+            height: 1px;
+            background-color: #e0e0e0;
+            margin: 30px 0;
+            position: relative;
+        }
+        
+        .divider::before {
+            content: "•••";
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: white;
+            padding: 0 10px;
+            color: #b2bec3;
+            font-size: 12px;
+        }
+        
+        .donation-info {
+            margin: 30px 0;
+        }
+        
+        .amount {
+            font-size: 32px;
+            font-weight: 700;
+            color: #2d3436;
+            margin-bottom: 5px;
+        }
+        
+        .target {
+            font-size: 16px;
+            color: #636e72;
+            margin-bottom: 20px;
+        }
+        
+        .progress-container {
+            height: 10px;
+            background-color: #e0e0e0;
+            border-radius: 5px;
+            overflow: hidden;
+            margin: 25px 0;
+        }
+        
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(to right, #00b894, #00cec9);
+            width: 3.8%;
+            border-radius: 5px;
+            transition: width 1s ease;
+        }
+        
+        .percentage {
+            text-align: right;
+            font-weight: 600;
+            color: #00b894;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        
+        .top-supporters {
+            margin-top: 30px;
+        }
+        
+        .top-supporters h3 {
+            font-size: 18px;
+            color: #2d3436;
+            margin-bottom: 15px;
+        }
+        
+        .supporter {
+            display: flex;
+            align-items: center;
+            padding: 12px 15px;
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            border-left: 4px solid #0984e3;
+        }
+        
+        .supporter-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: #dfe6e9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            color: #0984e3;
+        }
+        
+        .supporter-name {
+            font-weight: 500;
+        }
+        
+        .supporter-time {
+            font-size: 14px;
+            color: #636e72;
+            margin-top: 2px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #636e72;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            .name {
+                font-size: 24px;
+            }
+            
+            .amount {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="name">SalmanSukaCoklatt</h1>
+            <p class="thank-you">
+                <i class="fas fa-heart" style="color: #e84393; margin-right: 8px;"></i>
+                makasih donate nya kaka
+            </p>
+        </div>
+        
+        <a href="#" class="support-btn" id="donateBtn1">
+            <i class="fas fa-hands-helping" style="margin-right: 10px;"></i>
+            Beri Dukungan
+        </a>
+        
+        <div class="divider"></div>
+        
+        <div class="donation-info">
+            <div class="percentage">3.8%</div>
+            <div class="amount">IDR38,000</div>
+            <div class="target">Target IDR1,500.000</div>
+            
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+        </div>
+        
+        <a href="#" class="support-btn" id="donateBtn2">
+            <i class="fas fa-gift" style="margin-right: 10px;"></i>
+            Beri Dukungan
+        </a>
+        
+        <div class="top-supporters">
+            <h3><i class="fas fa-crown" style="color: #fdcb6e; margin-right: 8px;"></i> Top Supporters</h3>
+            
+            <div class="supporter">
+                <div class="supporter-icon">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div>
+                    <div class="supporter-name">Sejak awal</div>
+                    <div class="supporter-time">Donasi utama - IDR 20,000</div>
+                </div>
+            </div>
+            
+            <div class="supporter">
+                <div class="supporter-icon">
+                    <i class="fas fa-user-friends"></i>
+                </div>
+                <div>
+                    <div class="supporter-name">Sahabat Setia</div>
+                    <div class="supporter-time">Donasi kedua - IDR 10,000</div>
+                </div>
+            </div>
+            
+            <div class="supporter">
+                <div class="supporter-icon">
+                    <i class="fas fa-user-check"></i>
+                </div>
+                <div>
+                    <div class="supporter-name">Penggemar Baru</div>
+                    <div class="supporter-time">Donasi ketiga - IDR 8,000</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Halaman donasi dibuat dengan ❤️ oleh SalmanSukaCoklatt</p>
+        </div>
+    </div>
+
+    <script>
+        // Fungsi untuk menangani klik tombol donasi
+        document.getElementById('donateBtn1').addEventListener('click', function(e) {
+            e.preventDefault();
+            showDonationForm();
+        });
+        
+        document.getElementById('donateBtn2').addEventListener('click', function(e) {
+            e.preventDefault();
+            showDonationForm();
+        });
+        
+        function showDonationForm() {
+            // Simulasi form donasi
+            const amount = prompt("Masukkan jumlah donasi (IDR):", "50000");
+            
+            if (amount && !isNaN(amount) && amount > 0) {
+                // Format angka ke format IDR
+                const formattedAmount = new Intl.NumberFormat('id-ID', {
+                    style: 'currency',
+                    currency: 'IDR',
+                    minimumFractionDigits: 0
+                }).format(amount);
+                
+                // Simulasi peningkatan progress bar
+                const currentAmount = 38000;
+                const newAmount = currentAmount + parseInt(amount);
+                const targetAmount = 1000000;
+                const newPercentage = (newAmount / targetAmount * 100).toFixed(1);
+                
+                // Update tampilan
+                document.querySelector('.amount').textContent = formattedAmount;
+                document.querySelector('.percentage').textContent = newPercentage + '%';
+                document.getElementById('progressBar').style.width = newPercentage + '%';
+                
+                // Tambahkan supporter baru ke daftar
+                const supportersList = document.querySelector('.top-supporters');
+                const newSupporter = document.createElement('div');
+                newSupporter.className = 'supporter';
+                newSupporter.innerHTML = `
+                    <div class="supporter-icon">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <div>
+                        <div class="supporter-name">Donatur Baru</div>
+                        <div class="supporter-time">Donasi - ${formattedAmount}</div>
+                    </div>
+                `;
+                
+                // Tambahkan di awal daftar
+                supportersList.appendChild(newSupporter);
+                
+                // Animasi progress bar
+                const progressBar = document.getElementById('progressBar');
+                progressBar.style.transition = 'width 1.5s ease';
+                
+                alert(`Terima kasih atas donasi ${formattedAmount}! Donasi Anda berhasil ditambahkan.`);
+            } else if (amount !== null) {
+                alert("Masukkan jumlah donasi yang valid.");
+            }
+        }
+        
+        // Animasi progress bar saat halaman dimuat
+        window.addEventListener('load', function() {
+            const progressBar = document.getElementById('progressBar');
+            progressBar.style.width = '3.8%';
+        });
+    </script>
+</body>
+</html>
